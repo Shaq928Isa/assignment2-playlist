@@ -38,5 +38,11 @@ A song exists on its own, without any playlist. It can be created before the pla
 
 When I pressed Run in IntelliJ, the project did not compile and the IDE kept showing old errors, even after I fixed the code. I decided to build it from the terminal instead. First I typed `java Main` and got "Could not find or load main class Main", because the compiled classes were not in the project folder but in `out/`. I fixed it by compiling with `javac -d out src/*.java` and running with `java -cp out Main`, where `-cp out` tells Java where to look for the classes. After that, Main and LabTests ran fine.
 
+## 4. AI use
+
+Tool: Claude (Anthropic).
+Used for: writing the code of `Artist`, `Song`, `Playlist`, `Main` and `LabTests`, generating the class diagram and a first draft of this README. I went through the code, ran it, and can explain every part of it.
+
+AI code completion in the IDE was turned off.
 
 
